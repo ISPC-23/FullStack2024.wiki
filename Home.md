@@ -12,4 +12,4 @@ Tienda Full - Venta de bicicletas
 * Castillo Fernanda 
 * Krenn Federico
 * Liendo Germán
-* Olavarria Andres
+* Gillini Emiliano

@@ -13,3 +13,7 @@ Tienda Full - Venta de bicicletas
 * Krenn Federico
 * Liendo Germán
 * Gillini Emiliano
+
+## Novedades del equipo
+
+Sumamos al equipo un nuevo integrante: Gillini Emiliano

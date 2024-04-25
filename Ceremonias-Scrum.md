@@ -37,9 +37,6 @@ pueda mantenerse al día con el progreso e identificar cualquier problema potenc
 (Gestión visual en GitHub para observar el avance del sprint y actualizar las tareas a
 medida que se van completando).
 
-<a href='https://docs.google.com/spreadsheets/d/1M3a6IwL7xL24GgMTdAnBxpBUCi7d-87F/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true' target='_blank'>Product backlog</a>
-
-<a href="https://docs.google.com/spreadsheets/d/1FpjBaxzRVkHmdUPyz2rHew2kTEfPROsq/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true" target="_blank">Sprint backlog</a>
 
 ***
 

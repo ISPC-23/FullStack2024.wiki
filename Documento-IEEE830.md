@@ -233,13 +233,11 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
   <tbody>
     <tr>
       <td>N° de sprint</td>
-      <td>1</td>
+      <td>0</td>
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td><a href="
-https://docs.google.com/spreadsheets/d/1PDZADKy2If8YHv_HfDnZic7lXM269LoZ/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true
-" target="_blank">Acceso al sprint backlog</a></td>
+      <td></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -260,13 +258,11 @@ https://docs.google.com/spreadsheets/d/1PDZADKy2If8YHv_HfDnZic7lXM269LoZ/edit?us
   <tbody>
     <tr>
       <td>N° de sprint</td>
-      <td>2</td>
+      <td>1</td>
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td><a href="
-https://docs.google.com/spreadsheets/d/1IXzGFt9hbI4GeHzLY5y5n-rUTpUloHGd/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true
-" target="_blank">Acceso al sprint backlog</a></td>
+      <td></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>

@@ -52,3 +52,9 @@ medida que se van completando).
 - Espacio de preguntas y respuestas acerca de lo realizo y pautas para el próximo sprint
 - Revisamos y acomodamos el product backlog
 
+
+***
+
+### Retrospective
+
+**_Fecha_**: A designar

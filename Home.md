@@ -17,4 +17,5 @@ Tienda Full - Venta de bicicletas
 
 ## Novedades del equipo
 
-Sumamos al equipo nuevos integrantes: Gillini Emiliano y Caminos Picco Diego Emanuel. 
+- Sumamos al equipo nuevos integrantes: Gillini Emiliano y Caminos Picco Diego Emanuel.
+- El compañero Ancillotti Lautaro abandona la tecnicatura

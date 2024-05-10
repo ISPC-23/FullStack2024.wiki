@@ -29,8 +29,8 @@ El presente documento tiene como propósito definir las especificaciones funcion
    - Los administradores podrán editar la información de productos existentes, como nombre, descripción, precio y cantidad en stock.
    - Se proporcionará una interfaz para eliminar productos del catálogo si es necesario.
 
-2. **Gestión de Ventas**:
-   - El sistema registrará y mostrará un historial de ventas, incluyendo detalles de productos vendidos y fechas de transacción.
+2. **Gestión de compras**:
+   - El sistema registrará y mostrará un historial de compras para el usuario, incluyendo detalles de productos vendidos y fechas de transacción.
 
 3. **Gestión de Pedidos**:
    - Los usuarios podrán navegar por el catálogo de productos y agregar productos a su carrito de compras.
@@ -68,73 +68,63 @@ El presente documento tiene como propósito definir las especificaciones funcion
       <td>Desarrollador</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
-      <td>
-[lnancillotti@gmail.com](mailto:lnancillotti@gmail.com)
-</td>
+      <td>lnancillotti@gmail.com</td>
     </tr>
     <tr>
       <td>Barletta Fernando</td>
       <td>Desarrollador</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
-      <td>
-[ferbarletta@gmail.com](mailto:ferbarletta@gmail.com)
-</td>
+      <td>ferbarletta@gmail.com</td>
     </tr>
     <tr>
       <td>Blasiche Andrés</td>
       <td>Desarrollador</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
-      <td>
-[andresblasiche@gmail.com](mailto:andresblasiche@gmail.com)
-</td>
+      <td>andresblasiche@gmail.com</td>
     </tr>
     <tr>
       <td>Cabrera Veronica Soledad</td>
       <td>Desarrolladora</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
-      <td>
-[verosolc.30@gmail.com](mailto:verosolc.30@gmail.com)
-</td>
+      <td>verosolc.30@gmail.com</td>
     </tr>
     <tr>
       <td>Castillo Fernanda</td>
       <td>Desarrolladora</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
-      <td>
-[fernandaaracelicastillo@gmail.com](mailto:fernandaaracelicastillo@gmail.com)
-</td>
+      <td>fernandaaracelicastillo@gmail.com</td>
+    </tr>
+    <tr>
+      <td>Diego Caminos</td>
+      <td>Desarrollador</td>
+      <td>Estudiante</td>
+      <td>Diseño y programación</td>
+      <td>diegocaminos2008@gmail.com</td>
     </tr>
     <tr>
       <td>Krenn Federico</td>
       <td>Desarrollador / Scrum Master</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
-      <td>
-[fedekrenn@gmail.com](mailto:fedekrenn@gmail.com)
-</td>
+      <td>fedekrenn@gmail.com</td>
     </tr>
     <tr>
       <td>Liendo Germán</td>
       <td>Desarrollador</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
-      <td>
-[g3rm6n@gmail.com](mailto:g3rm6n@gmail.com)
-</td>
+      <td>g3rm6n@gmail.com</td>
     </tr>
- </tr>
     <tr>
       <td>Emiliano Gillini</td>
       <td>Desarrollador</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
-      <td>
-[emigillini@hotmail.com](mailto:emigillini@hotmail.com)
-</td>
+      <td>emigillini@hotmail.com</td>
     </tr>
   </tbody>
 <table>
@@ -211,7 +201,7 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
 
 ### 2.3 Restricciones
 
-- Lenguajes y tecnologías en uso: HTML, CSS, JavaScript, Python y MySQL.
+- Lenguajes y tecnologías en uso: Angular, Bootstrap, TypeScript, Python, Django y MySQL.
 
 - El sistema se diseñará según el modelo cliente/servidor.
 

@@ -57,4 +57,38 @@ medida que se van completando).
 
 ### Retrospective
 
-**_Fecha_**: A designar
+**_Fecha_**: 30/4/24
+
+**_Participa el total de los integrantes_**
+
+- Evaluamos el desempeño del equipo durante el sprint, identificando qué aspectos funcionaron bien y cuáles podrían mejorar: Se discutió que el equipo dividió bien las asignaciones, si bien este sprint no tenía código logramos replicar lo trabajado el año pasado. 
+- Charlamos sobre puntos de comunicación para la división de tareas que podrían mejorarse
+- Se reconoció que algunos miembros del equipo podrían beneficiarse de capacitación adicional en ciertas tecnologías utilizadas en el proyecto, por lo que se acordó organizar sesiones de formación para reforzar las habilidades necesarias.
+
+## Sprint 1
+
+### Planning
+
+**_Fecha_**: 1/05/24
+
+**_Participa el total de los integrantes_**
+
+-  
+
+
+***
+
+### Review
+
+**_Fecha_**: 9/05/24
+
+**_Participa el total de los integrantes_**
+
+- 
+
+
+***
+
+### Retrospective
+
+**_Fecha_**: A realizarse

@@ -10,7 +10,7 @@ Proyecto: Sitio de E-commerce para bicicletería "Tienda Full"
 
 |  Fecha  | Revisión | Autor | Verificado dep. Calidad |
 |---------|----------|-------|-------------------------| 
-| 16/04/24 |  1.0.0   | Ancillotti, Barletta, Blasiche, Cabrera, Castillo, Krenn, Liendo, Gillini | ✔️ | 
+| 16/04/24 |  1.0.0   | Ancillotti, Barletta, Blasiche, Cabrera, Castillo, Caminos, Krenn, Liendo, Gillini | ✔️ | 
 
 ## 1. Introducción
 

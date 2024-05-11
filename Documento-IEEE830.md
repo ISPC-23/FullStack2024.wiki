@@ -10,7 +10,7 @@ Proyecto: Sitio de E-commerce para bicicletería "Tienda Full"
 
 |  Fecha  | Revisión | Autor | Verificado dep. Calidad |
 |---------|----------|-------|-------------------------| 
-| 16/04/24 |  1.0.0   | Ancillotti, Barletta, Blasiche, Cabrera, Castillo, Caminos, Krenn, Liendo, Gillini | ✔️ | 
+| 16/04/24 |  1.0.0   | Barletta, Blasiche, Cabrera, Caminos, Castillo, Krenn, Liendo, Gillini | ✔️ | 
 
 ## 1. Introducción
 
@@ -64,13 +64,6 @@ El presente documento tiene como propósito definir las especificaciones funcion
   </thead>
   <tbody>
     <tr>
-      <td>Ancillotti Lautaro</td>
-      <td>Desarrollador</td>
-      <td>Estudiante</td>
-      <td>Diseño y programación</td>
-      <td>lnancillotti@gmail.com</td>
-    </tr>
-    <tr>
       <td>Barletta Fernando</td>
       <td>Desarrollador</td>
       <td>Estudiante</td>
@@ -92,18 +85,18 @@ El presente documento tiene como propósito definir las especificaciones funcion
       <td>verosolc.30@gmail.com</td>
     </tr>
     <tr>
+      <td>Caminos Diego</td>
+      <td>Desarrollador</td>
+      <td>Estudiante</td>
+      <td>Diseño y programación</td>
+      <td>diegocaminos2008@gmail.com</td>
+    </tr>
+    <tr>
       <td>Castillo Fernanda</td>
       <td>Desarrolladora</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>
       <td>fernandaaracelicastillo@gmail.com</td>
-    </tr>
-    <tr>
-      <td>Diego Caminos</td>
-      <td>Desarrollador</td>
-      <td>Estudiante</td>
-      <td>Diseño y programación</td>
-      <td>diegocaminos2008@gmail.com</td>
     </tr>
     <tr>
       <td>Krenn Federico</td>
@@ -120,7 +113,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
       <td>g3rm6n@gmail.com</td>
     </tr>
     <tr>
-      <td>Emiliano Gillini</td>
+      <td>Gillini Emiliano</td>
       <td>Desarrollador</td>
       <td>Estudiante</td>
       <td>Diseño y programación</td>

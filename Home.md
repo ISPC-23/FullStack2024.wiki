@@ -5,7 +5,6 @@ Tienda Full - Venta de bicicletas
 ## Participantes
 
 
-* **Ancillotti Lautaro** - (_Developer_)
 * **Barletta Fernando** - (_Developer_)
 * **Blasiche Andrés** - (_Developer_)
 * **Cabrera Veronica Soledad** - (_Developer_)

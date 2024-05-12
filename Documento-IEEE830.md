@@ -245,7 +245,7 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td> [Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1F94oPeTyEoYGrL-SKh3XlzLIwx738sZD/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true) </td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1F94oPeTyEoYGrL-SKh3XlzLIwx738sZD/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>

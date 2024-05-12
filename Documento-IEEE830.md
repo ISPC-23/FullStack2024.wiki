@@ -220,7 +220,7 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td></td>
+      <td>N/A</td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -228,7 +228,7 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana </td>
+      <td>Cierre semana 28/4</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
@@ -245,7 +245,7 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td></td>
+      <td>[Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1F94oPeTyEoYGrL-SKh3XlzLIwx738sZD/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true)</td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -253,7 +253,7 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana </td>
+      <td>Cierre semana 13/5</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>

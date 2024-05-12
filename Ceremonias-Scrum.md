@@ -73,8 +73,11 @@ medida que se van completando).
 
 **_Participa el total de los integrantes_**
 
--  
-
+- Revisión detallada de los requisitos del documento en el aula virtua para identificar las funcionalidades específicas a implementar durante el Sprint 1.
+- Desglose de los requisitos en tareas concretas que formarán parte del Sprint Backlog, utilizando el tablero Kanban de GitHub para gestionar las historias de usuario/issues.
+- Estimación del esfuerzo necesario para completar cada tarea discutiendo los criterios de aceptación para cada historia de usuario.
+- Priorización de las tareas según su importancia y dependencias entre ellas, considerando los objetivos del producto y el alcance.
+- Asignación de responsables para cada tarea, asegurando una distribución equitativa de trabajo dentro del equipo, y establecimiento de plazos definalización, teniendo en cuenta la capacidad del equipo y los plazos del proyecto.
 
 ***
 
@@ -84,8 +87,10 @@ medida que se van completando).
 
 **_Participa el total de los integrantes_**
 
-- 
-
+- Demostración de las funcionalidades implementadas durante el Sprint 1, incluyendo la Interfaz de Usuario del dashboard, así como la lógica de negocio del backend.
+- Recopilación de comentarios y sugerencias del equipo sobre las funcionalidades desarrolladas, para identificar áreas de mejora y posibles cambios para futuras aciones.
+- Verificación del cumplimiento de los objetivos establecidos para el sprint, asegurando que todas las historias de usuario planificadas hayan sido completadas satisfactoriamente.
+- Discusión de posibles desviaciones o problemas encontrados durante el desarrollo del sprint y propuesta de soluciones para encararlos en futuros sprints.
 
 ***
 

@@ -1,1 +1,1 @@
-![der](https://github.com/ISPC-23/FullStack2023/assets/90353038/f2fa005c-c2d3-42c8-8a20-2f7dccc87eed) 
+![der](https://github.com/ISPC-23/FullStack2024/assets/90353038/c6052e13-9cb2-4bc4-aceb-7f0e7556c7f7)

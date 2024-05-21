@@ -261,3 +261,28 @@ https://docs.google.com/spreadsheets/d/1hYe_4MCet5VZSsePLaZaCriaig4JzFWn/edit?us
     </tr>
   </tbody>
 <table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>N° de sprint</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Sprint Backlog</td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1aK4WVwiQlGjV2cPHMDdrkwTy5AwSZGXX/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
+    </tr>
+    <tr>
+      <td>Responsabilidades </td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Calendario</td>
+      <td>Cierre semana 3/6</td>
+    </tr>
+    <tr>
+      <td>Inconvenientes: </td>
+      <td>-</td>
+    </tr>
+  </tbody>
+<table>

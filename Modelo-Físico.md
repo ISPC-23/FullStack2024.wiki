@@ -69,7 +69,7 @@ A través del Lenguaje de Definición de Datos (DDL) se describe la estructura f
 
 ### Tabla carrito
 
-![carrito](https://github.com/ISPC-23/FullStack2024/assets/133985134/8dacb9fb-522f-4115-b64b-440d9ce64efe)
+![carrito](https://github.com/ISPC-23/FullStack2024/assets/133985134/1b46a2b5-be00-41f0-ad89-2927fa54264e)
 
 ### Tabla detalle_carrito
 

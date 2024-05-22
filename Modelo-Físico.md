@@ -73,4 +73,4 @@ A través del Lenguaje de Definición de Datos (DDL) se describe la estructura f
 
 ### Tabla detalle_carrito
 
-![image](https://github.com/ISPC-23/FullStack2024/assets/133985134/a98de375-2122-4855-ba26-2b2a4849f958)
+![detalle_carrito](https://github.com/ISPC-23/FullStack2024/assets/133985134/d1379a49-160a-4862-bdd8-72cd67cd2cb0)

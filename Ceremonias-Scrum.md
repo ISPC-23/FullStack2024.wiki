@@ -97,3 +97,28 @@ medida que se van completando).
 ### Retrospective
 
 **_Fecha_**: A realizarse
+
+SPRINT 2
+Miércoles 22/05
+### PLANNING
+
+Participa el total de los integrantes
+
+    • Revisión detallada de los requisitos del documento en el aula virtual para identificar las funcionalidades específicas a implementar durante el Sprint 2.
+    • Desglose de los requisitos en tareas concretas que formarán parte del Sprint Backlog, utilizando el tablero Kanban de GitHub para gestionar las historias de usuario/issues.
+    • Priorización de las tareas según su importancia y dependencias entre ellas, considerando los objetivos del producto y el alcance.
+    • Asignación de responsables para cada tarea, asegurando una distribución equitativa de trabajo dentro del equipo, y establecimiento de plazos de finalización, teniendo en cuenta la capacidad del equipo y los plazos del proyecto.
+
+### REVIEW 
+Martes 28/05 
+
+Participa la mayoría de los integrantes 
+
+    • Demostración de las funcionalidades implementadas durante el Sprint 2, Formularios reactivos, Dashboard con la implementación del carrito.
+    • Probamos la Conexión con el backend para recuperar los datos de los productos/servicios.
+    • Recopilación de comentarios y sugerencias del equipo sobre las funcionalidades desarrolladas.
+    • Se coordinan los pasos a seguir para cumplir con los objetivos solicitados tanto para el back como para el front, asegurando que todas las historias de usuario planificadas hayan sido completadas satisfactoriamente.
+
+### Retrospective
+
+**_Fecha_**: A realizarse

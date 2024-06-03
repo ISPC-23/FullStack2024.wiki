@@ -99,10 +99,10 @@ medida que se van completando).
 **_Fecha_**: A realizarse
 
 SPRINT 2
-Miércoles 22/05
+**_Fecha_**: 22/05
 ### PLANNING
 
-Participa el total de los integrantes
+**_Participa el total de los integrantes_**
 
     • Revisión detallada de los requisitos del documento en el aula virtual para identificar las funcionalidades específicas a implementar durante el Sprint 2.
     • Desglose de los requisitos en tareas concretas que formarán parte del Sprint Backlog, utilizando el tablero Kanban de GitHub para gestionar las historias de usuario/issues.
@@ -110,9 +110,9 @@ Participa el total de los integrantes
     • Asignación de responsables para cada tarea, asegurando una distribución equitativa de trabajo dentro del equipo, y establecimiento de plazos de finalización, teniendo en cuenta la capacidad del equipo y los plazos del proyecto.
 
 ### REVIEW 
-Martes 28/05 
+**_Fecha_**:28/05 
 
-Participa la mayoría de los integrantes 
+**_Participa la mayoría de los integrantes_**
 
     • Demostración de las funcionalidades implementadas durante el Sprint 2, Formularios reactivos, Dashboard con la implementación del carrito.
     • Probamos la Conexión con el backend para recuperar los datos de los productos/servicios.

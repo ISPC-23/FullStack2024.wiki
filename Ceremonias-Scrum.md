@@ -117,7 +117,7 @@ SPRINT 2
     • Demostración de las funcionalidades implementadas durante el Sprint 2, Formularios reactivos, Dashboard con la implementación del carrito.
     • Probamos la Conexión con el backend para recuperar los datos de los productos/servicios.
     • Recopilación de comentarios y sugerencias del equipo sobre las funcionalidades desarrolladas.
-    • Se coordinan los pasos a seguir para cumplir con los objetivos solicitados tanto para el back como para el front, asegurando que todas las historias de usuario planificadas hayan sido completadas satisfactoriamente.
+    • Se coordinan los pasos a seguir para cumplir con los objetivos solicitados tanto para el back como para el front, asegurando que todas las historias de usuario planificadas hayan sido completadas satisfactoriamente a la fecha de entregar el trabajo.
 
 ### Retrospective
 

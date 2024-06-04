@@ -106,9 +106,9 @@ medida que se van completando).
 - En cuanto a los aspectos a mejorar, consideramos que la comunicación para la división de tareas podría optimizarse.
 - Además, podríamos coordinar reuniones presenciales para desarrollar, lo que fortalecería al equipo. 
 
-## SPRINT 2
+## Sprint 2
 **_Fecha_**: 22/05/24
-### PLANNING
+### Planning
 
 **_Participa el total de los integrantes_**
 
@@ -117,7 +117,7 @@ medida que se van completando).
     • Priorización de las tareas según su importancia y dependencias entre ellas, considerando los objetivos del producto y el alcance.
     • Asignación de responsables para cada tarea, asegurando una distribución equitativa de trabajo dentro del equipo, y establecimiento de plazos de finalización, teniendo en cuenta la capacidad del equipo y los plazos del proyecto.
 
-### REVIEW 
+### Review 
 **_Fecha_**:28/05 
 
 **_Participa la mayoría de los integrantes_**

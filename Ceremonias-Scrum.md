@@ -96,10 +96,18 @@ medida que se van completando).
 
 ### Retrospective
 
-**_Fecha_**: A realizarse
+**_Fecha_**: 15/05/24
 
-SPRINT 2
-**_Fecha_**: 22/05
+**_Participa el total de los integrantes_**
+
+- Evaluamos el desempeño del equipo durante el sprint 1. 
+- Como punto favorable, destacamos las acciones proactivas previas a recibir las consignas del sptint (instalación y configuración de frameworks) lo que nos dió más tiempo para desarrollar. 
+- Las reuniones virtuales realizadas fueron muy importantes para compartir los avances y evacuar dudas. 
+- En cuanto a los aspectos a mejorar, consideramos que la comunicación para la división de tareas podría optimizarse.
+- Además, podríamos coordinar reuniones presenciales para desarrollar, lo que fortalecería al equipo. 
+
+## SPRINT 2
+**_Fecha_**: 22/05/24
 ### PLANNING
 
 **_Participa el total de los integrantes_**
